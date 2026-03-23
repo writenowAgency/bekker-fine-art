@@ -1,0 +1,12 @@
+{
+  "theme": "light",
+  "autoSave": true,
+  "showDescriptions": true,
+  "activityNotifications": true,
+  "compactView": false,
+  "debugMode": false,
+  "backupReminder": true,
+  "maxImageSize": 25,
+  "currency": "ZAR",
+  "dateFormat": "DD/MM/YYYY"
+}

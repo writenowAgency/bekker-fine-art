@@ -1,0 +1,28 @@
+[
+  {
+    "id": "contact001",
+    "type": "general",
+    "name": "Emma Wilson",
+    "email": "emma.wilson@email.com",
+    "phone": "+27 11 555 0123",
+    "message": "I'm interested in learning more about your artistic process and upcoming exhibitions.",
+    "timestamp": "2024-12-10T14:30:00Z",
+    "status": "read"
+  },
+  {
+    "id": "contact002",
+    "type": "purchase_inquiry",
+    "name": "Michael Chen",
+    "email": "m.chen@gmail.com",
+    "phone": "+27 82 456 7890",
+    "message": "I'm interested in purchasing 'The Light is Gold'. Could you provide more details about framing options?",
+    "timestamp": "2024-12-08T09:15:00Z",
+    "status": "read",
+    "artworkIds": [
+      "w001"
+    ],
+    "totalAmount": 23500,
+    "deliveryPreference": "Collection",
+    "specialRequests": "Would like to see it in person first"
+  }
+]

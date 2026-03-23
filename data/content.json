@@ -1,0 +1,19 @@
+{
+  "gallery": {
+    "title": "Gallery",
+    "description": "Mixed order of sold & available works as requested. Use the filters to browse."
+  },
+  "about": {
+    "title": "Stefan Bekker",
+    "subtitle": "Meet the Artist",
+    "description": "Award-winning chef Stefan Bekker escapes career stress through emotional art that speaks to our internal selves.\n\nWith years of experience crafting edible art, Stefan brings the same passion and attention to detail to his abstract works. Each piece is a meditation on transformation and the courage to start again.\n\nFrom the kitchen to the canvas, every creation tells a story of resilience, beauty, and the endless pursuit of authentic expression.",
+    "artistImage": "/images/stefan.jpeg"
+  },
+  "contact": {
+    "title": "Get in touch",
+    "description": "For commissions, studio visits, or purchase enquiries, send a message. We aim to respond within 24 hours.",
+    "phone": "+27 11 083 9898",
+    "email": "info@bekkerfineart.co.za",
+    "instagram": "@bekkerfineart"
+  }
+}
